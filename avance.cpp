@@ -7,30 +7,33 @@ private:
     string codigo;
     string nombre;
     string ciudad;
-    int    capacidad;
+    int capacidad;
     string especialidades;
-    int    personalMedico;
+    int personalMedico;
     double presupuesto;
-    int    ocupacionActual;
+    int ocupacionActual;
 
 public:
-    Hospital(string codigo, string nombre, string ciudad, int capacidad,
-             string especialidades, int personalMedico, double presupuesto) {
-        this->codigo          = codigo;
-        this->nombre          = nombre;
-        this->ciudad          = ciudad;
-        this->capacidad       = capacidad;
-        this->especialidades  = especialidades;
-        this->personalMedico  = personalMedico;
-        this->presupuesto     = presupuesto;
-        this->ocupacionActual = 0;
+    Hospital(string cod, string nom, string ciu, int cap, string esp, int pers, double pres) {
+        codigo = cod; nombre = nom; ciudad = ciu; capacidad = cap;
+        especialidades = esp; personalMedico = pers; presupuesto = pres;
+        ocupacionActual = 0;
     }
 
-    void setOcupacion(int o) { ocupacionActual = o; }
+    // Retorna el código para usar en la función Hash
+    string getCodigo() { return codigo; }
 
-    bool estaSobrecargado() const {
-        return (ocupacionActual * 100 / capacidad) > 90;
+    void setOcupacion(int nuevaOcupacion) {
+        ocupacionActual = nuevaOcupacion;
     }
+
+    // Lógica del diagrama de flujo: O(1) [2]
+    bool estaSobrecargado() {
+        if (capacidad == 0) return true; // Evitar división por cero
+        double porcentaje = (ocupacionActual * 100.0) / capacidad;
+        return porcentaje > 90;
+    }
+
 
     void imprimir() const {
         cout << "Hospital [" << codigo << "] " << nombre << " - " << ciudad << endl;
