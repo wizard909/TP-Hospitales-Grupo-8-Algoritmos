@@ -1,0 +1,163 @@
+<mxfile host="65bd71144e">
+    <diagram name="Avance_TP" id="avance">
+        <mxGraphModel dx="1463" dy="737" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="HOS" value="Hospital" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="40" width="280" height="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a1" value="- codigo: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="26" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a2" value="- nombre: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="50" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a3" value="- ciudad: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="74" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a4" value="- capacidad: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="98" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a5" value="- ocupacionActual: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="122" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a6" value="- especialidades: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="146" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a7" value="- personalMedico: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="170" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_a8" value="- presupuesto: double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="194" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_sep" value="" style="line;strokeColor=#6c8ebf;fillColor=none;" parent="HOS" vertex="1">
+                    <mxGeometry y="218" width="280" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m1" value="+ getCodigo(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="226" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m2" value="+ getNombre(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="250" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m3" value="+ getCiudad(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="274" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m4" value="+ getCapacidad(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="298" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m5" value="+ getEspecialidades(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="322" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m6" value="+ getPersonalMedico(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="346" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m7" value="+ getPresupuesto(): double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="370" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m8" value="+ setOcupacion(int): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="394" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m9" value="+ estaSobrecargado(): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;fontStyle=1;" parent="HOS" vertex="1">
+                    <mxGeometry y="418" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m10" value="+ tieneEspecialidad(string): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="442" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="HOS_m11" value="+ imprimir(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="HOS" vertex="1">
+                    <mxGeometry y="466" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC" value="Paciente" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="40" width="280" height="298" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_a1" value="- id: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="26" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_a2" value="- dni: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="50" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_a3" value="- diagnostico: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="74" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_a4" value="- prioridad: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="98" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_a5" value="- fechaIngreso: string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="122" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_sep" value="" style="line;strokeColor=#6c8ebf;fillColor=none;" parent="PAC" vertex="1">
+                    <mxGeometry y="146" width="280" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m1" value="+ getId(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="154" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m2" value="+ getDni(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="178" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m3" value="+ getPrioridad(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="202" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m4" value="+ getFechaIngreso(): string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="226" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m5" value="+ esMasPrioritario(Paciente*): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;fontStyle=1;" parent="PAC" vertex="1">
+                    <mxGeometry y="250" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="PAC_m6" value="+ imprimir(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="PAC" vertex="1">
+                    <mxGeometry y="274" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="NOD" value="NodoHash" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="680" y="40" width="280" height="106" as="geometry"/>
+                </mxCell>
+                <mxCell id="NOD_a1" value="+ dato: Hospital*" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="NOD" vertex="1">
+                    <mxGeometry y="26" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="NOD_a2" value="+ siguiente: NodoHash*" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="NOD" vertex="1">
+                    <mxGeometry y="50" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="NOD_sep" value="" style="line;strokeColor=#d6b656;fillColor=none;" parent="NOD" vertex="1">
+                    <mxGeometry y="74" width="280" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="NOD_m1" value="+ NodoHash(Hospital*)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="NOD" vertex="1">
+                    <mxGeometry y="82" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA" value="TablaHashHospitales" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="1" vertex="1">
+                    <mxGeometry x="680" y="190" width="280" height="178" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_a1" value="- tabla: NodoHash**" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="THA" vertex="1">
+                    <mxGeometry y="26" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_a2" value="- tamano: int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="THA" vertex="1">
+                    <mxGeometry y="50" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_sep" value="" style="line;strokeColor=#82b366;fillColor=none;" parent="THA" vertex="1">
+                    <mxGeometry y="74" width="280" height="8" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_m1" value="+ TablaHashHospitales(int)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="THA" vertex="1">
+                    <mxGeometry y="82" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_m2" value="+ insertar(Hospital*): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="THA" vertex="1">
+                    <mxGeometry y="106" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_m3" value="+ buscar(string): Hospital*" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;fontStyle=1;" parent="THA" vertex="1">
+                    <mxGeometry y="130" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="THA_m4" value="+ ~TablaHashHospitales(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;" parent="THA" vertex="1">
+                    <mxGeometry y="154" width="280" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="REL1" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;strokeColor=#6c8ebf;" parent="1" source="THA" target="NOD" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="REL2" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endFill=0;strokeColor=#d6b656;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="NOD" target="HOS" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="820" y="10" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="820" y="30"/>
+                            <mxPoint x="240" y="30"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
